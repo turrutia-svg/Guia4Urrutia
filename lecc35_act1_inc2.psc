@@ -1,4 +1,4 @@
-Algoritmo Codigo2
+Algoritmo lecc35_act1_inc2
     Definir mes, dia Como Entero
     Definir signo, horoscopo Como Caracter
 	
