@@ -1,6 +1,6 @@
 Algoritmo lecc35_act1_inc2
     Definir mes, dia Como Entero
-    Definir signo, horoscopo Como Caracter
+    Definir signo, horoscopo Como Caracter 
 	
     Escribir "Ingrese mes de nacimiento (1-12):"
     Leer mes
