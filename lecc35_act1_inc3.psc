@@ -1,4 +1,4 @@
-Algoritmo Conversiones
+Algoritmo lecc35_act1_inc3
     Escribir "Ingrese la cantidad en metros:"
     Leer metros
     Escribir "Seleccione la unidad a convertir (a. Milimetros, b. Centimetros, c. Decimetros, d. Hectometros, e. Kilometros):"
